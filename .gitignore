@@ -1,0 +1,14 @@
+# Showcase repository: documentation and images only. Never commit source, builds or secrets.
+*.py
+*.ts
+*.js
+*.exe
+*.dll
+*.apk
+*.zip
+*.pem
+*.key
+*.json
+.env*
+Thumbs.db
+desktop.ini
